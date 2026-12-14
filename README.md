@@ -1,44 +1,19 @@
 # Stelios Zacharioudakis
 
-**Machine Learning Engineer · Applied AI and ML Systems · New York**
+**Machine Learning Engineer · New York**
 
-I build systems that make predictions, test them against later outcomes and let people inspect where they failed. My recent work covers subway forecasts, coding agents and language model inference.
+I build real-time ML systems and evaluate coding agents and language models. I publish the experiments, test cases and failure analysis alongside the code.
 
-[Portfolio](https://stelioszach.com/) · [Project timeline](https://stelioszach.com/projects/) · [CV](https://stelioszach.com/cv/) · [LinkedIn](https://www.linkedin.com/in/stelios-zach) · [Email](mailto:stelios@stelioszach.com)
+[Portfolio](https://stelioszach.com/) · [CV](https://stelioszach.com/cv/) · [LinkedIn](https://www.linkedin.com/in/stelios-zach) · [Email](mailto:stelios@stelioszach.com)
 
-## Featured work
+## Selected work
 
-### [MTA-Scan](https://github.com/stelioszach03/NYC-Subway-Anomaly-Detection) · Real-time forecasting
+- **[MTA-Scan](https://github.com/stelioszach03/NYC-Subway-Anomaly-Detection)** forecasts gaps between subway arrival estimates across 214 New York platforms. [Replay a day](https://stelioszach.com/demos/mta-scan/?view=history) · [Compare ten models](https://stelioszach.com/demos/mta-scan/?view=stations#results)
+- **[ForgeRL](https://github.com/stelioszach03/forgerl)** compares six coding-agent policies across 162 repair attempts. [Inspect patches and tests](https://stelioszach.com/demos/forgerl/)
+- **[Speculative Decoding in Practice](https://github.com/stelioszach03/speculative-decoding-benchmarks)** measures latency and token agreement across 288 generations in Transformers and vLLM. [Read the paper](https://stelioszach.com/documents/speculative-decoding-in-practice.pdf)
 
-How far apart will the next two arrival estimates be? I compared ten methods across **214 platforms** on four New York subway lines. At 15 minutes, Graph WaveNet reduced mean absolute error from 116.76 to 97.53 seconds against a historical median. At 30 minutes the median won on seven of the 14 test days.
-
-[Live map](https://stelioszach.com/demos/mta-scan/) · [Replay a day](https://stelioszach.com/demos/mta-scan/?view=history) · [Compare models](https://stelioszach.com/demos/mta-scan/?view=stations#results) · [Study and data](https://github.com/stelioszach03/NYC-Subway-Anomaly-Detection/releases/tag/platform-study-v1.0.0)
-
-### [ForgeRL](https://github.com/stelioszach03/forgerl) · Coding agent evaluation
-
-When a patch passes the visible tests, will it survive a hidden test? I built a sandboxed repair harness and compared six routing policies across **162 episodes and 27 tasks**. The explorer shows the proposed patch, verification outcome and cost for each run.
-
-[Inspect a repair](https://stelioszach.com/demos/forgerl/) · [Pilot report](https://github.com/stelioszach03/forgerl/blob/main/artifacts/forgebench/v0.3-pilot1/report/pilot-report.md) · [Follow-up study](https://github.com/stelioszach03/forgerl/blob/main/artifacts/forgebench/exposed-replication-v1/RESULTS.md)
-
-### [Speculative Decoding in Practice](https://github.com/stelioszach03/speculative-decoding-benchmarks) · Inference evaluation
-
-Across **288 timed generations**, EAGLE-3 reduced elapsed time by 49.9% in the vLLM comparison. The external draft in Transformers took 80.0% longer. Both methods sometimes changed the generated tokens, so the report pairs timing with output agreement.
-
-[Interactive results](https://stelioszach.com/#inference-systems) · [Read the paper](https://stelioszach.com/documents/speculative-decoding-in-practice.pdf) · [Reproduce the analysis](https://github.com/stelioszach03/speculative-decoding-benchmarks/blob/main/docs/REPRODUCIBILITY.md)
-
-## More projects
-
-| Project | Question | Explore |
-| --- | --- | --- |
-| [DeID Privacy Studio](https://github.com/stelioszach03/deid-privacy-studio) | Which identifiers can the detector miss in a synthetic document? | [Review text](https://stelioszach.com/demos/deid/) |
-| [LLM verification with Z3](https://github.com/stelioszach03/llm-smt-verifiable-reasoning) | Does solver feedback help a language model repair a candidate? | [Check a candidate](https://stelioszach.com/demos/smt-verify/) |
-| [TrustQueryNet](https://github.com/stelioszach03/TrustQueryNet) | Does targeted label repair outperform random selection under the same budget? | [See the pilot](https://github.com/stelioszach03/TrustQueryNet/blob/main/artifacts/feature-repair-pilot/v1-2026-09-24/REPORT.md) |
-
-[![Recorded milestones for eight projects from April 2025 to December 2026. Open the timeline for dated source links.](milestones.svg)](https://stelioszach.com/projects/)
-
-[Portfolio source](https://github.com/stelioszach03/stelioszach-portfolio) · [Browse all project milestones](https://stelioszach.com/projects/) · [Evidence index](https://github.com/stelioszach03/stelioszach-portfolio/blob/main/docs/EVIDENCE_INDEX.md)
-
-## Experience and research
+<details>
+<summary>Experience, education and ongoing research</summary>
 
 ### AsklepiosMed — Applied AI and production engineering
 
@@ -62,4 +37,4 @@ Ongoing independent research explores verifier-guided self-improvement and conti
 
 I work with Python, PyTorch, FastAPI, React, PostgreSQL, Redis and Docker. I’m interested in roles where I can own a system from the first experiment through deployment and monitoring.
 
-[Profile history](TIMELINE.md) · [Contact me](mailto:stelios@stelioszach.com)
+</details>
