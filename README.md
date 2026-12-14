@@ -12,6 +12,10 @@ I build real-time ML systems and evaluate coding agents and language models. I p
 - **[ForgeRL](https://github.com/stelioszach03/forgerl)** compares six coding-agent policies across 162 repair attempts. [Inspect patches and tests](https://stelioszach.com/demos/forgerl/)
 - **[Speculative Decoding in Practice](https://github.com/stelioszach03/speculative-decoding-benchmarks)** measures latency and token agreement across 288 generations in Transformers and vLLM. [Read the paper](https://stelioszach.com/documents/speculative-decoding-in-practice.pdf)
 
+## Research
+
+**[Risk Curves for Fourier-Sparse Boolean Models](https://stelioszach.com/research/fourier-risk-curves/)** with Eleftherios Zacharioudakis. Submitted to JMLR. [Paper (PDF)](https://stelioszach.com/documents/fourier-risk-curves.pdf)
+
 <details>
 <summary>Experience, education and ongoing research</summary>
 
