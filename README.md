@@ -9,7 +9,7 @@ I build real-time ML systems and evaluate coding agents and language models. I p
 ## Selected work
 
 - **[MTA-Scan](https://github.com/stelioszach03/NYC-Subway-Anomaly-Detection)** forecasts the gaps between arrival estimates on 23 New York transit lines. [Replay a day](https://stelioszach.com/demos/mta-scan/?view=history) · [Compare ten models](https://stelioszach.com/demos/mta-scan/?view=stations#results)
-- **[ForgeRL](https://github.com/stelioszach03/forgerl)** compares six coding-agent policies across 162 repair attempts. [Compare repairs](https://stelioszach.com/demos/forgerl/) · [Check missed failures](https://stelioszach.com/demos/forgerl/#verification-study)
+- **[ForgeRL](https://github.com/stelioszach03/forgerl)** compares coding models across 192 recorded answers. [Inspect a repair](https://stelioszach.com/demos/forgerl/) · [Replay routing decisions](https://stelioszach.com/demos/forgerl/#routing)
 - **[Speculative Decoding in Practice](https://github.com/stelioszach03/speculative-decoding-benchmarks)** measures latency and token agreement across 288 generations in Transformers and vLLM. [Read the paper](https://stelioszach.com/documents/speculative-decoding-in-practice.pdf)
 
 ## Research
