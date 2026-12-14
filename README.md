@@ -2,15 +2,17 @@
 
 **Machine Learning Engineer · New York**
 
-I build real-time ML systems and evaluate coding agents and language models. I publish the experiments, test cases and failure analysis alongside the code.
+I build real-time forecasting systems and evaluate coding agents and language models. I share the code, test cases and examples of where the models fail.
 
-[Portfolio](https://stelioszach.com/) · [CV](https://stelioszach.com/cv/) · [LinkedIn](https://www.linkedin.com/in/stelios-zach) · [Email](mailto:stelios@stelioszach.com)
+[Portfolio](https://stelioszach.com/) · [CV](https://stelioszach.com/cv/) · [LinkedIn](https://www.linkedin.com/in/stelios-zach/) · [Email](mailto:stelios@stelioszach.com)
 
 ## Selected work
 
-- **[MTA-Scan](https://github.com/stelioszach03/NYC-Subway-Anomaly-Detection)** forecasts the gaps between arrival estimates on 23 New York transit lines. [Replay a day](https://stelioszach.com/demos/mta-scan/?view=history) · [Compare ten models](https://stelioszach.com/demos/mta-scan/?view=stations#results)
-- **[ForgeRL](https://github.com/stelioszach03/forgerl)** compares coding models across 192 recorded answers. [Inspect a repair](https://stelioszach.com/demos/forgerl/) · [Replay routing decisions](https://stelioszach.com/demos/forgerl/#routing)
-- **[Speculative Decoding in Practice](https://github.com/stelioszach03/speculative-decoding-benchmarks)** measures latency and token agreement across 288 generations in Transformers and vLLM. [Read the paper](https://stelioszach.com/documents/speculative-decoding-in-practice.pdf)
+- **[ForgeRL](https://github.com/stelioszach03/forgerl)** · When does a retry help a coding agent? On 24 new tasks, the 14B model solved 18 on its first attempt. Six retries added one solution. [Inspect the fix](https://stelioszach.com/demos/forgerl/?cohort=primary&model=14B&strategy=retry&repair=raster-collapse#transfer-case) · [Replay routing decisions](https://stelioszach.com/demos/forgerl/#routing)
+- **[MTA-Scan](https://github.com/stelioszach03/NYC-Subway-Anomaly-Detection)** · I forecast gaps between arrival estimates on 23 New York transit lines. A separate four-line study compares ten methods on 214 platforms. [Replay a day](https://stelioszach.com/demos/mta-scan/?view=history) · [Compare forecasts](https://stelioszach.com/demos/mta-scan/?view=stations#results)
+- **[Speculative Decoding in Practice](https://github.com/stelioszach03/speculative-decoding-benchmarks)** · I measured latency and token agreement across 288 generations. In vLLM, EAGLE-3 cut elapsed time by 49.9% and matched the baseline token sequence in 40 of 96 pairs. [Read the paper](https://stelioszach.com/documents/speculative-decoding-in-practice.pdf)
+
+[Review redactions](https://stelioszach.com/demos/deid/) · [Verify an answer with Z3](https://stelioszach.com/demos/smt-verify/) · [Explore label repair](https://stelioszach.com/projects/#trustquerynet)
 
 ## Research
 
