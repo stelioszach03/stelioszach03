@@ -1,46 +1,55 @@
 # Stelios Zacharioudakis
 
-**Machine Learning Engineer · New York**
+I study when limited or noisy observations support reliable decisions. I work on learning theory, efficient algorithms and uncertainty in machine learning.
 
-I build real-time forecasting systems and evaluate coding agents and language models. I share the code, test cases and examples of where the models fail.
+[Research](https://stelioszach.com/#research) · [Research CV](https://stelioszach.com/cv/) · [LinkedIn](https://www.linkedin.com/in/stelios-zach/) · [Email](mailto:stelios@stelioszach.com)
 
-[Portfolio](https://stelioszach.com/) · [CV](https://stelioszach.com/cv/) · [LinkedIn](https://www.linkedin.com/in/stelios-zach/) · [Email](mailto:stelios@stelioszach.com)
+## Selected research
 
-## Selected work
+### [BSc thesis | MRI reconstruction under distribution shift](https://pergamos.lib.uoa.gr/en/item/uoadl:5432472)
 
-- **[ForgeRL](https://github.com/stelioszach03/forgerl)** · When does a retry help a coding agent? On 24 new tasks, the 14B model solved 18 on its first attempt. Six retries added one solution. [Inspect the fix](https://stelioszach.com/demos/forgerl/?cohort=primary&model=14B&strategy=retry&repair=raster-collapse#transfer-case) · [Replay routing decisions](https://stelioszach.com/demos/forgerl/#routing)
-- **[MTA-Scan](https://github.com/stelioszach03/NYC-Subway-Anomaly-Detection)** · I forecast gaps between arrival estimates on 23 New York transit lines. A separate four-line study compares ten methods on 214 platforms. [Replay a day](https://stelioszach.com/demos/mta-scan/?view=history) · [Compare forecasts](https://stelioszach.com/demos/mta-scan/?view=stations#results)
-- **[Speculative Decoding in Practice](https://github.com/stelioszach03/speculative-decoding-benchmarks)** · I measured latency and token agreement across 288 generations. In vLLM, EAGLE-3 cut elapsed time by 49.9% and matched the baseline token sequence in 40 of 96 pairs. [Read the paper](https://stelioszach.com/documents/speculative-decoding-in-practice.pdf)
+BSc in Computer Science, National and Kapodistrian University of Athens · September 2026
 
-[Review redactions](https://stelioszach.com/demos/deid/) · [Verify an answer with Z3](https://stelioszach.com/demos/smt-verify/) · [Explore label repair](https://stelioszach.com/projects/#trustquerynet)
+I reimplemented the score-based solver of Song et al. in PyTorch. After adapting the prior on 40 OASIS-1 subjects, I tested one slice each from 48 others. At 24× simulated undersampling, mean PSNR within the head mask improved by **6.38 dB over the unadapted prior**. This retrospective study had no clinical validation.
 
-## Research
+In a separate experiment on 32 BraTS slices, I gave uncertainty-guided and random sampling 20 extra k-space columns each. The paired difference was −0.06 dB (95% CI −0.48 to +0.36). I found no clear advantage. [Thesis, Table 5.4](https://stelioszach.com/documents/zacharioudakis-bsc-thesis-2026.pdf#page=36)
 
-**[Risk Curves for Fourier-Sparse Boolean Models](https://stelioszach.com/research/fourier-risk-curves/)** with Eleftherios Zacharioudakis. Submitted to JMLR. [Paper (PDF)](https://stelioszach.com/documents/fourier-risk-curves.pdf)
+[Thesis, Table 7.5](https://stelioszach.com/documents/zacharioudakis-bsc-thesis-2026.pdf#page=51) · [Separate BraTS aggregate checks](https://github.com/stelioszach03/mri-reconstruction-evidence)
 
-<details>
-<summary>Experience, education and ongoing research</summary>
+The repository checks recorded BraTS tables. It does not reproduce the OASIS-1 experiment or rerun the solver.
 
-### AsklepiosMed — Applied AI and production engineering
+### [Risk Curves for Fourier-Sparse Boolean Models](https://stelioszach.com/research/fourier-risk-curves/)
 
-Led architecture and delivery of a production platform unifying member services, publishing and association administration. Engineered React interfaces, Express APIs and PostgreSQL workflows with role-based access controls; owned application deployment and service operations. **Head Engineer: June 2022–July 2026.**
+Stylianos-Georgios Zacharioudakis and Eleftherios Zacharioudakis. Preprint submitted to the Journal of Machine Learning Research (JMLR).
 
-The current project includes **multilingual NLP workflows** for announcement drafting, email preparation, proofreading, text improvement and Greek-to-English, Russian and Simplified Chinese translation. Structured JSON outputs, terminology and integrity checks, bounded retries, fallback handling, editorial review and usage controls support the application. These capabilities describe continued project work after July 2026.
+I initiated the project and serve as corresponding author. We contributed comparably to the mathematics and writing.
 
-[Engineering case study](https://github.com/stelioszach03/stelioszach-portfolio/blob/main/case-studies/asklepiosmed.md) · [Public platform](https://asklepiosmed.org/)
+Can two problems tie with one Fourier term and differ with four? We estimate the best achievable error across sparsity budgets under uniform inputs. At fixed accuracy, our membership-query bound is independent of dimension. Our estimator uses exhaustive search.
 
-### MRI reconstruction — PyTorch and generative models
+[Read the preprint](https://stelioszach.com/documents/fourier-risk-curves.pdf) · [Check the 32-input example](https://github.com/stelioszach03/stelioszach-portfolio/tree/main/research/fourier-risk-curves)
 
-Reimplemented a published score-based reconstruction method, converted a pretrained Flax checkpoint and evaluated uncertainty and retrospective domain shift. The thesis reports reference PSNR agreement **within 0.15 dB on 256 BraTS slices** at 4×, 8× and 24× undersampling. The evidence companion adds reproducible tables, plots and independent CPU ensemble diagnostics. Original method and prior credited; no clinical validation.
+### [World Model Reliability Under Shift](https://stelioszach.com/world-model-reliability/)
 
-[Thesis and methods](https://stelioszach.com/#mri) · [Evidence and diagnostics](https://github.com/stelioszach03/mri-reconstruction-evidence)
+Did learned timing help? I compared seven controllers on 20 simulated PointMaze maps under five conditions, for 700 episodes. With zero input, deflection or a camera shift, a geometric controller with known calibration, colors and motion parameters reached the goal in 60/60 episodes. With reduced search, HWM reached 40/60 and flat PLDM 11/60. Equal planning calls involved different amounts of computation. Learned timing did not improve success in this setup.
 
-## Background
+[Compare recorded paths](https://stelioszach.com/world-model-reliability/#Panel?map=08&shift=stall&a=visual&b=flat) · [All seven controllers](https://stelioszach.com/world-model-reliability/#breakdown) · [Separate grid illustration](https://stelioszach.com/world-model-reliability/#sandbox)
 
-**BSc in Computer Science — National and Kapodistrian University of Athens, June 2026.** Degree: Very Good. BSc thesis: Excellent, **10/10**; deposited September 2026.
+## Other experiments
 
-Ongoing independent research explores verifier-guided self-improvement and continual learning for coding agents, including task selection, procedural memory, retention and transfer. My world-model work studies imagination horizons, critic stability and policy evaluation. These research directions are unpublished; controlled evaluations and failed hypotheses remain part of the record.
+### [ForgeRL](https://github.com/stelioszach03/forgerl)
 
-I work with Python, PyTorch, FastAPI, React, PostgreSQL, Redis and Docker. I’m interested in roles where I can own a system from the first experiment through deployment and monitoring.
+When does a second attempt help? On 24 authored Python tasks, the 14B model solved 18 initially. Six retries added one solution. A fixed escalation rule solved 19 and a learned selector solved 17. The study recorded 192 responses across three model sizes, including eight public exercises scored separately. [Inspect the repairs](https://stelioszach.com/demos/forgerl/#transfer)
 
-</details>
+### [Speculative Decoding in Practice](https://github.com/stelioszach03/speculative-decoding-benchmarks)
+
+I timed 288 generations in 144 pairs. In vLLM, EAGLE-3 cut mean latency by 49.9% and reproduced the baseline token sequence in 40 of 96 pairs. Exact token agreement alone cannot establish answer quality. [Read the preprint](https://stelioszach.com/documents/speculative-decoding-in-practice.pdf)
+
+### [TrustQueryNet](https://github.com/stelioszach03/TrustQueryNet)
+
+[Label repair](https://github.com/stelioszach03/TrustQueryNet) · On a two-seed frozen-feature pilot, calibrated MC-mean balanced accuracy was 0.5276 for BALD, 0.5275 for matched random repair and 0.5279 for no repair. The two repair arms each used 351 simulated queries per seed. The pilot showed no clear gain on this metric.
+
+## Engineering
+
+I led engineering for the Paphos Medical Association from June 2022 to July 2026. MTA-Scan covers 23 lines. Its controlled forecast study covers four lines. A separate [notice pilot](https://stelioszach.com/demos/mta-scan/data/notice-study.json) had sufficient data in 31 of 101 half-hour windows. It measures first receipt of a notice, which can differ from incident onset.
+
+[Production case study](https://stelioszach.com/#asklepios) · [NYC subway forecasts](https://stelioszach.com/demos/mta-scan/) · [Review redactions](https://stelioszach.com/demos/deid/) · [Verify an answer with Z3](https://stelioszach.com/demos/smt-verify/)
